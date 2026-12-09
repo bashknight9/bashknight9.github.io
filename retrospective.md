@@ -1,0 +1,9 @@
+# Brooke Knight
+## Computing Applications
+# Project Retrospective
+### What went well
+- For this being my very first opportunity to work with HTML and CSS, I feel I have learned so much in this class. I had no issue with beginning index.html and it linked well with style.css. Figuring out how to do Project 02 all requirement for Project 03 were easy in index.html and style.css. I applied the same knowledge for the about.html and feel I have a very good chance I did it correctly. I also had a very easy time linking the stylesheet to about.html.
+### What could be improved
+- Everything I mention here was my learning curve. Figuring out a color palette was a little difficult at first. I didnt want to go too bold with colors to take away from the images. I settled with light natural coloring to make images stand out. Color palette still took some time to find the right shade. I was nervous to commit to images since I had not learned how to add images. It ended up not being too difficult. Webpage looked great in VS code so I pushed to Github. Everything worked outside Github, but after the pushed the code some images did not load. I remembered the teacher mentioning letter case sensitivity from earlier in the class. It still did not work and finally discovered how to change the file name for images in the Repository.
+### What would I do differently?
+- I do realize the more I learn on these programs the more I am applying to my next projects with a little less mistake. To prevent scope creep in the future, I will do more research on how-to before trying to apply to the project. This is what I did for images and had a smoother transition than the mindless clicking I did with file name change on images. I didnt go too crazy with adding new stuff as I have a lot to learn. My webpage and repository requirements are everything I have learned in this class with some additional research.
