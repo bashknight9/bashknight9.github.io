@@ -73,9 +73,9 @@
      - Markdown in /docs with clickable link
      - Working link for repository turned in for submission
      - Working link for url turned in for submission
-     - README.md has link for website  
+     - README.md has link for website, repository, /doc, /root  
  ## Assumption
  - Continued access for future edits
  -  Portrait Photography will be added at later date. TBD
  - Social media links to be added at later date.
-
+ - This will be the perfect prototype to test everything I learn in the future on. 
