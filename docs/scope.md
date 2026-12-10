@@ -1,7 +1,7 @@
 
 # Brooke Knight
 ## Computing applications
-# Brooke Knight Photography Webpage Project
+# Brooke Knight Photography- A project for CMPA 3301
  ## Purpose
      Project is to design a website for Brooke Ashley Photography. A website to display clients portfolio to share with future clientele. 
  ## Description
