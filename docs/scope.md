@@ -37,6 +37,7 @@
          - retrospective.md
              - Final project reflection
  #### Time
+ **Project due date December 10, 2026**
  - scope.md
  - index.html
  - style.css
@@ -45,6 +46,7 @@
          - structure of page
          - linked from index.html
     - .md files
+         - create /docs folder
     - img files
          - image folder
          - visible images
@@ -74,6 +76,7 @@
      - Working link for repository turned in for submission
      - Working link for url turned in for submission
      - README.md has link for website, repository, /doc, /root  
+     - Repository & Website link work for submission 
  ## Assumption
  - Continued access for future edits
  -  Portrait Photography will be added at later date. TBD
